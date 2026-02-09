@@ -1,0 +1,361 @@
+
+
+
+Question: 1
+Ans : define:javascript ak programming language ha jo website ko dynamic bnata ha.
+Role : "javaScript sa  Website interactive banti ha"
+"user experience best hota" 
+"web apps ban sakhta like (facebook, youtube etc)"
+
+question :2
+Ans: variable ak box hota hai jis ma data store karta hain.
+variable Data store karta ha , data ko use karta ha , data ko change kar sakhta hai. 
+
+question : 3
+Ans:1: let : Most Used. , value change ho sakhti , safe and modern 
+let use : jab value change ho . 
+2: Var :  old method , same name ka variable dobara ban  sakhta ,
+aj kal use nhi hota.
+3: const: fixed value , jab value hamesha same rehni ho, not change, 
+
+question : 4
+Ans: data type btata ha ke variable ke andar kis type ka data hota hai.
+ Exp: 1: let name = "Azad";  //String
+      2: let marks= 45;    // number
+      3: let isStudent= true; // boolean
+      4: let student = {  /// object
+            name : "Azad"; 
+            age : 18;
+           }
+
+question :5
+Ans : 1:Primitive : simple single value hota ha.
+    2: Non-Primitive: multiple value store karta ha.
+
+
+question: 6
+Ans : Operater wo symbole ha jo kaam (opeartion) karta ha like :(add , subtract, etc)
+3exapmle 1: let a = 10;
+let b = 5;                    // Arithematic oper exp (+)
+let sum = a + b;
+2: let x = 10;
+let y = 10;
+console.log(x == y); // true   //comparison oper exp
+3: let age = 18;
+let hasCNIC = true;
+                              //Logical oper expl
+console.log(age >= 18 && hasCNIC); // true
+
+question :7
+Ans: 1(=)value assign (dene) ke liye use hota hai.
+Right side ki value left side ke variable mein store hoti hai.
+2(==) srif value compare karta ha
+data type ko ignore karta ha
+3(===) Do values or unka data type dono check karta ha
+yeh zyada safe or recommended hota ha
+
+question 8
+Ans:if else= condition ka base par decision lena ka leya hota ha.
+example= let age =15;
+if (age>=18){
+console.log("nic eligible");
+} else{
+console.log("not eligible");
+}
+
+question =9
+Ans:(switch case)=jab aik he variable ko multiple values se check karna ho. 
+break role: agar break na lgaen to necha saare cases run ho jata han
+
+question 10
+Ans; if , else 1.Zyada conditions hon to code lamba aur confusing ho jata hai.
+2 point:Multiple conditions (>, <, &&, ||) check kar sakta hai
+
+switch case:1:Ek hi variable ke bohat saare options hon to code zyada clear aur readable hota hai
+2:Sirf ek variable/value ko different cases se compare karta hai
+
+
+
+
+
+       Section 1
+       question1
+       Ans
+       var: function scope ,reassignble yes , redcleared yes
+       let: block scope ,  reassign yes , redecleard No
+       const : block scope, No reassign, no redcleared
+
+       question 2
+       function testVar() {
+           if (true) {
+               var a = 10;   // function scoped
+               let b = 20;   // block scoped
+               const c = 30; // block scoped
+           }
+          console.log(a); // 10 (accessible)
+           console.log(b); // Error: b is not defined
+         console.log(c); // Error: c is not defined
+      }
+      testVar();
+       var can be accessed outside the block but inside function.
+      let and const are block scoped, cannot be accessed outside the block.
+
+
+question 2
+console.log(x);
+var x = 10;
+ouput : undefined
+reason: 
+var is hoisted, meaning the declaration is moved to the top, but assignment is not hoisted.
+
+JS interprets it as:
+
+question3
+var x;
+console.log(x); // undefined
+x = 10;
+undefined
+console.log(y);
+let y = 20;
+canot accees y before initlization
+
+question 4
+explain assign sting a number variable in js
+JavaScript is dynamically typed, so variable type can change at runtime.
+
+Assigning a string to a number variable doesn’t throw an error, but now the variable holds a string.
+
+
+question 5
+let value = "123"; //could be any variable
+
+ Check type
+console.log(typeof value); // string
+
+ //Convert to number safely
+let numValue = Number(value);
+
+if (!isNaN(numValue)) {
+    console.log("Converted number:", numValue);
+} else {
+    console.log("Cannot convert to number!");
+}
+
+
+
+section 2
+question 6
+Ans:
+==  Equality operator (checks value only, performs type coercion)
+
+===  Strict equality operator (checks value and type)
+
+question 7
+code 10  to 50 &&and ||
+let num = 25;
+
+if (num >= 10 && num <= 50) {
+    console.log(num + " is between 10 and 50");
+} else {
+    console.log(num + " is NOT between 10 and 50");
+}
+
+
+question 8
+console.log(5 + "5" - 3);
+out out= 52
+
+question 9
+Why NaN === NaN is false
+
+In JavaScript, NaN (Not a Number) is unique.
+NaN is never equal to anything, even itself.
+
+question 10
+ternary operate pas fail 50
+let marks = 65;
+
+let result = (marks >= 50) ? "Passed" : "Failed";
+console.log(result); // Passed
+
+
+
+
+
+section 3
+question 11 
+nested if else to assign grade
+function assignGrade(marks) {
+    if (marks >= 80) {
+        return "Grade: A";
+    } else {
+        if (marks >= 60) {
+            return "Grade: B";
+        } else {
+            if (marks >= 50) {
+                return "Grade: C";
+            } else {
+                return "Fail";
+            }
+        }
+    }
+}
+console.log(assignGrade(85)); 
+console.log(assignGrade(72)); 
+console.log(assignGrade(55)); 
+console.log(assignGrade(40));
+
+
+question 12
+When nested if-else is preferred over multiple if-else
+
+Use case: When conditions are hierarchical, i.e., one condition depends on the previous.
+Reason:
+Multiple independent if-else may check all conditions unnecessarily.
+Nested if-else avoids redundant checks once a condition is met.
+
+
+question 13
+function assignGradeSwitch(marks) {
+    switch(true) {
+        case (marks >= 80):
+            return "Grade: A";
+        case (marks >= 60):
+            return "Grade: B";
+        case (marks >= 50):
+            return "Grade: C";
+        default:
+            return "Fail";
+    }
+}
+
+
+console.log(assignGradeSwitch(85));
+console.log(assignGradeSwitch(72)); 
+console.log(assignGradeSwitch(55)); 
+console.log(assignGradeSwitch(40));
+
+question 14
+let x = 10;
+
+if(x > 5){
+    if(x < 15){
+        console.log("Inside");
+    } else {
+        console.log("Outside");
+    }
+}
+
+output: inside
+
+question 15
+function dayType(day) {
+    switch(day) {
+        case "Monday":
+        case "Tuesday":
+        case "Wednesday":
+        case "Thursday":
+        case "Friday":
+            return "Weekday";
+        case "Saturday":
+        case "Sunday":
+            return "Weekend";
+        default:
+            return "Invalid day";
+    }
+}
+
+// Example
+console.log(dayType("Monday"));   // Weekday
+console.log(dayType("Sunday"));   // Weekend
+console.log(dayType("Holiday"));  // Invalid day
+
+
+
+section 4
+queation 16
+for (let i = 2; i <= 20; i += 2) {
+    console.log(i);
+}
+
+// Output: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20
+
+
+question 17
+
+let i = 1;
+while (i <= 30) {
+    if (i % 3 === 0) {
+        console.log(i);
+    }
+    i++;
+}
+
+// Output: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30
+
+
+qeation 18
+let j = 5;
+do {
+    console.log(j);
+    j--;
+} while (j >= 1);
+
+// Output: 5, 4, 3, 2, 1
+
+
+queation 19
+
+let arr = [1, 2, 3, 4, 5];
+let sum = 0;
+
+for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
+}
+
+console.log("Sum:", sum); // Sum: 15
+
+queation 20
+for (let i = 0; i < 5; i++) {
+    if (i === 3) break;
+    console.log(i);
+}
+predict out put
+0
+1
+2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //question : (loop) 1//
+      //For loop syntax:
+      //for (initialization; condition;increment/decrement){
+      //code to excute
+      //}
+      ///Exapmle:
+      // for (let i = 1; i <= 5; i++) {
+      // document.write(i);
+      // }
+
+      //   question: 2
+      //   For =Jab iteration count pata ho ,arrays ya repetitive task ka leya hota ha.
+      //   While=  Jab count nhi pata , condition check karni ho.
+
+      //     question =3
+      //     let i = 1;
+      // do {
+      // console.log(i);
+      // i++;
+      // } while(i <=7);
+
+      // function: 7 qustion :
+      // questioon1
+
+      //function: code ka reusable block jo specfic kaam karta ho us ko fuction kahta han.
+      //   function sum(a, b) {
+      //     return a + b;
+      //   }
+      //   let result = sum(5, 3);
+      //   console.log(result);
+
+      // question 2
+      // const upper = (text) => {
+      //     return text.toUpperCase();
+      // };
+      // let result = upper("pakistan");
+      // console.log(result);
+
+      //question3
+      // setTimeout(function() {
+      //     console.log("Hello after 2 seconds");
+      // }, 2000);
+
+      // questuin 4
+      // function addNumbers(a, b) {
+      //   let sum = a + b;
+      //   return sum;
+      // }
+      // let result = addNumbers(5, 10);
+      // console.log(result);
+      // question5
+      // Function jo 1 se 10 tak numbers print kare
+      // function print() {
+      //   for (let i = 1; i <= 10; i++) {
+      //     console.log(i);
+      //   }
+      // }
+      // print();
+      // question 6
+      // Function to calculate grade based on marks
+      // function calculateGrade(marks) {
+      //     if (marks >= 80 && marks <= 100) {
+      //         console.log("Grade: A+");
+      //     } else if (marks >= 70 && marks < 80) {
+      //         console.log("Grade: A");
+      //     } else if (marks >= 60 && marks < 70) {
+      //         console.log("Grade: B");
+      //     } else if (marks >= 50 && marks < 60) {
+      //         console.log("Grade: C");
+      //     } else if (marks >= 40 && marks < 50) {
+      //         console.log("Grade: D");
+      //     } else if (marks >= 0 && marks < 40) {
+      //         console.log("Grade: F");
+      //     } else {
+      //         console.log("Invalid marks! Please enter 0-100.");
+      //     }
+      //   }
+      // calculateGrade(85);
+      // calculateGrade(73);
+      // calculateGrade(58);
+      // calculateGrade(35);
+
+      // question 7
+      // function ka benefits
+      // 1:ek bar function likho or multiple jgaah pa cal karo
+      // 2:Code ko chhote-chhote parts me divide karta hai, jisse samajhna easy hota hai
+      // 3:same code baar-baar likhne ki zarurat nahi.
+      // 4:calculateGrade() function ko alag-alag students ke marks ke liye use kar sakte h
+
+      // uses:  Array me numbers ka sum, filter karna, sort karna.
+      // 2:Buttons click karna, pop-up show karna, animations start karna.
+      // 3:Function ke through server se data fetch karna ya database me store karna
+
+      // question5 nested if else + switch
+      // queation 1
+      // Function to calculate grade and return message
+      // function grade(marks) {
+      //     if (marks >= 0 && marks <= 100) {
+      //         if (marks >= 80) {
+      //             return "Excellent! Your grade is A+";
+      //         } else if (marks >= 70) {
+      //             return "Great! Your grade is A";
+      //         } else if (marks >= 60) {
+      //             return "Good! Your grade is B";
+      //         } else if (marks >= 50) {
+      //             return "You passed! Your grade is C";
+      //         } else if (marks >= 40) {
+      //             return "Barely passed! Your grade is D";
+      //         } else {
+      //             return "Failed! Your grade is F";
+      //         }
+      //     } else {
+      //         return "Invalid marks! Enter a number between 0 and 100";
+      //     }
+      // }
+      // console.log(grade(85));
+      // console.log(grade(72));
+      // console.log(grade(55));
+      // console.log(grade(35));
+      // console.log(grade(110));
+
+      // question 2
+      // Function to print day name based on number
+      // function getDayName(dayNumber) {
+      //     let dayName;
+
+      //     switch(dayNumber) {
+      //         case 1:
+      //             dayName = "Monday";
+      //             break;
+      //         case 2:
+      //             dayName = "Tuesday";
+      //             break;
+      //         case 3:
+      //             dayName = "Wednesday";
+      //             break;
+      //         case 4:
+      //             dayName = "Thursday";
+      //             break;
+      //         case 5:
+      //             dayName = "Friday";
+      //             break;
+      //         case 6:
+      //             dayName = "Saturday";
+      //             break;
+      //         case 7:
+      //             dayName = "Sunday";
+      //             break;
+      //         default:
+      //             dayName = "Invalid day number! Please enter 1-7.";
+      //     }
+      //     return dayName;
+      // }
+      // console.log(getDayName(1));
+      // console.log(getDayName(5));
+      // console.log(getDayName(7));
+      // console.log(getDayName(9));
+
+      // question 3
+      // if else=Jab conditions complex ya multiple logical checks hon
+      // flexible or powerful.
+
+      // switch csae :Jab ek variable ke multiple exact values ke liye alag actions perform karne ho.
+      // code zyaada readable aur organized hota hai
+
+      // question 4
+      // deafult  role= default tab execute hota hai jab koi case match nahi karta.
+      // basically deaflt ek backup plan hai
+
+      // question general mix
+      // queston 1
+      // Function to perform calculation
+      // function calculate(num1, num2, operator) {
+      //   switch (operator) {
+      //     case "+":
+      //       return num1 + num2;
+      //     case "-":
+      //       return num1 - num2;
+      //     case "*":
+      //       return num1 * num2;
+      //     case "/":
+      //       if (num2 !== 0) {
+      //         return num1 / num2;
+      //       } else {
+      //         return "Error! Division by zero";
+      //       }
+      //     default:
+      //       return "Invalid operator!";
+      //   }
+      // }
+
+      // let continueCalc = true;
+
+      // while (continueCalc) {
+      //   let num1 = parseFloat(prompt("Enter first number:"));
+      //   let num2 = parseFloat(prompt("Enter second number:"));
+      //   let operator = prompt("Enter operator (+, -, *, /):");
+
+      //   let result = calculate(num1, num2, operator);
+      //   alert("Result: " + result);
+      //   let userChoice = prompt("Do you want to calculate again? (yes/no)");
+      //   if (userChoice.toLowerCase() !== "yes") {
+      //     continueCalc = false;
+      //     alert("Calculator closed. Thank you!");
+      //   }
+      // }
+
+      // question  2
+      // break:Loop ko turant rokne ke liye use hota hai.
+      // jab break execute hota loop ka execute imedatiely stop ho jata ha or control loop ka bad chala jata ha
+
+      // continue:Loop ke current iteration ko skip karne ke liye use hota hai.
+      // Loop stop nahi hota, bas next iteration pe jump kar jata hai.
+
+      // queation 3
+
+      // && and || exapmple
+      // // Function to check if student passed
+      // function checkStudentStatus(marks, attendance) {
+      //     if (marks >= 50 && attendance >= 75) {
+      //         if (marks >= 80) {
+      //             return "Excellent! You passed with distinction.";
+      //         } else if (marks >= 60) {
+      //             return "Good! You passed.";
+      //         } else {
+      //             return "You passed just barely!";
+      //         }
+      //     } else if (marks < 50 || attendance < 75) {
+      //         return "Failed! Either marks or attendance is insufficient.";
+      //     } else {
+      //         return "Invalid input!";
+      //     }
+      // }
+      // console.log(checkStudentStatus(85, 80));
+      // console.log(checkStudentStatus(65, 78));
+      // console.log(checkStudentStatus(55, 70));
+      // console.log(checkStudentStatus(40, 90));
+
+      // scetion 5
+      // // queation 21
+      // function getMax(a, b) {
+      //     if (a > b) {
+      //         return a;
+      //     } else {
+      //         return b;
+      //     }
+      // }
+      // console.log(getMax(10, 20));
+      // console.log(getMax(50, 25));
+
+      // // queation 22
+      // convert in arrow function queation 21
+      // const getMax = (a, b) => (a > b ? a : b);
+      // console.log(getMax(10, 20));
+      // console.log(getMax(50, 25));
+
+      // queation 23
+      // hellow word anonyms functin 2 Sec
+      // setTimeout(function() {
+      //     console.log("Hello World");
+      // }, 2000);
+
+      // queation 24
+      //parameter deafult value wiith function exapmle
+      // function greet(name = "Guest") {
+      //     console.log("Hello, " + name + "!");
+      // }
+      // greet("Azad");
+      // greet();
+      // queation arry
+      // let names = ["azad", "ali", "noma", "sara"];
+      // names.splice(1, 1);
+      // console.log(names);
+
+      // queation array
+      // let arr = [1, 2, 3, 4, 5];
+
+      // // Reverse the array
+      // arr.reverse();
+      // // Convert to string separated by "-"
+      // let str = arr.join("-");
+
+      // console.log(str);
+
+      // queation Array
+
+      // let students = ["Ali", "Ahmed", "Sara", "Hina"];
+
+      // // Remove "Ahmed"
+      // let index = students.indexOf("Ahmed");
+      // if (index !== -1) {
+      //     students.splice(index, 1);
+      // }
+
+      // // Add "Zoya" at the start
+      // students.unshift("Zoya");
+
+      // console.log(students);
+    </script>
+  </body>
+</html>
